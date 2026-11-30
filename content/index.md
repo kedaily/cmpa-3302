@@ -52,4 +52,4 @@ You can add more pages to your website by adding more Markdown files to the `con
 
 ## Assignments
 
--[[org-system-analysis|The Smithsonian Institution Collections]]
+-[[org-system-analysis/index|The Smithsonian Institution Collections]]
