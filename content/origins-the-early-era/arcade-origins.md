@@ -43,4 +43,6 @@ By the mid-to-late 1970s, arcades had become established venues. Games such as *
 - [[../milestone-games-genre-evolution/index|Milestone Games & Genre Evolution]]
 - [[../culture-fandom-global-impact/index|Culture, Fandom & Global Impact]]
 
-[[origins-the-early-era/index|← Back to Origins The Early Era]]
+[[../index|← Back to Knowledge Base Home]]
+
+#### See also: [[../reference-sites|Full Reference List (APA)]]

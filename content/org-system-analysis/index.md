@@ -43,3 +43,6 @@ Overall, the Collection Search Center demonstrates how a faceted organizing syst
 
 #### Smithsonian Institution Collection Search Center
 https://collections.si.edu/search/
+
+
+[[../index|← Back to Knowledge Base Home]]

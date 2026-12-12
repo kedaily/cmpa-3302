@@ -39,3 +39,6 @@ The 2600 is widely regarded as the beginning of the second generation of home co
 -[[../console-generations-hardware-evolution/index|Console Generations & Hardware Evolution]]
 
 [[origins-the-early-era/index|← Back to Origins The Early Era]]
+[[../index|← Back to Knowledge Base Home]]
+
+#### See also: [[../reference-sites|Full Reference List (APA)]]

@@ -31,6 +31,6 @@ Landmark titles codify mechanics, invent or redefine genres, and demonstrate the
 - Foundational pre-1980s experiments --> [[../origins-the-early-era/index| Origins & The Early Era]]
 - Business and market context --> [[../industry-business-market-shifts/index|Industry, Business & Market Shifts]]
 
-Return to the [[../index|<-- Back to Knowledge Base Home]] 
+ [[../index|← Back to Knowledge Base Home]]
 
 #### See also: [[../reference-sites|Full Reference List (APA)]] 

@@ -3,7 +3,7 @@ title: Reference Sites
 ---
 # Reference sites
 
-
+---
 ## Core History Sources
 
 History.com. (2017, September 1). Video game history.
@@ -18,7 +18,7 @@ gamedesignskills.com/gaming/history
 Udonis. (2026, January 6). THe complete history of video games 1952-2026.
 blog.udonis.co/mobile-marketing/mobile-games/history-video-games
 
-
+---
 ## Specific People, Machines & Events
 
 Smithsonian Institution. (n.d.). Video game history: The father of the video game- the Ralph Baer prototypes and electronic games.
@@ -33,6 +33,7 @@ https://www.acmi.net.au/stories-and-ideas/videogame-set-match/
 NeoTeo. (2019, June 18). *The history of Atari: From Spacewar! to the video game crash.*
 neoteo.com/en/the-history-of-atari
 
+---
 ## Supporting Sources
 
 Human Kinetics. (2023). The birth and development of sports video games from the 1950s to the early 1980s. *Sport History Review*, 54(2).
@@ -40,4 +41,9 @@ https://journals.humankinetics.com/view/journals/shr/54/2/article-p200.xml
 
 The Case of the Video Game Lawsuit Racket. (2024, October 7). *How a patent infringement lawsuit between Atari and Magnavox (over_ Pong_) led to the era of patent trolls* 
 https://www.lexology.com/library/detail.aspx?g=97305af8-1f69-4f7f-a0cf-8e92dc05a0fb
+
+---
+
+[[../index|← Back to Knowledge Base Home]]
+
 

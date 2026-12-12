@@ -21,7 +21,7 @@ Console hardware has evolved in distinct generations, each defined by major leap
  - Games, genres, and design techniques enabled by each generation --> [[../milestone-games-genres-evolution/index|Milestone Games, Genres & Design]]
  - Early hardware foundations --> [[../origins-the-early-era/index|Origins & The Early Era]]
 
-[[../index| <-- Back to Knowledge Base Home]]
+[[../index|← Back to Knowledge Base Home]]
 
 #### See also: [[../reference-sites|Full Reference List (APA)]]
 

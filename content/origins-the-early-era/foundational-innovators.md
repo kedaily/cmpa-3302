@@ -45,3 +45,6 @@ Commercial industry begins
 - [[early-era-legacy|Early Era Legacy]]
 
 [[origins-the-early-era/index|← Back to Origins The Early Era]]
+[[../index|← Back to Knowledge Base Home]]
+
+#### See also: [[../reference-sites|Full Reference List (APA)]]

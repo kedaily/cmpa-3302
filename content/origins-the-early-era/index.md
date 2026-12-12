@@ -36,3 +36,6 @@ The origins of the early era of video games help lead to the what has developed 
 - Design and technology → [[../technology-art-game-design/index|Technology, Art & Game Design]]
 ---
 [[../index|← Back to Knowledge Base Home]]
+
+#### See also: [[..reference-stes|Full Reference List (APA)]]
+
