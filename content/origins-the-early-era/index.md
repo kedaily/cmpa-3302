@@ -37,5 +37,5 @@ The origins of the early era of video games help lead to the what has developed 
 ---
 [[../index|← Back to Knowledge Base Home]]
 
-#### See also: [[..reference-sites|Full Reference List (APA)]]
+#### See also: [[../reference-sites|Full Reference List (APA)]]
 
