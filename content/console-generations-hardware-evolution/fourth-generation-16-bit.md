@@ -1,5 +1,6 @@
 ---
-title: Fourth Generation 16-bit
+title: Fourth Generation (16-bit)
+Date: 2026-12-11
 ---
 # Fourth Generation (16-bit)
 

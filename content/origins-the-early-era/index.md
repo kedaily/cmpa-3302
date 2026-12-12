@@ -1,5 +1,6 @@
 ---
 title: Origins & The Early Era (pre-1980s)
+Date: 2026-12-11
 ---
 # Origins & The Early Era
 
@@ -33,9 +34,8 @@ The origins of the early era of video games help lead to the what has developed 
 - Hardware evolution → [[../console-generations-hardware-evolution/index|Console Generations & Hardware Evolution]]
 - Landmark titles → [[../milestone-games-genre-evolution/index|Milestone Games & Genre Evolution]]
 - Business models → [[../industry-business-market-shifts/index|Industry, Business & Market Shifts]]
-- Design and technology → [[../technology-art-game-design/index|Technology, Art & Game Design]]
 ---
 [[../index|← Back to Knowledge Base Home]]
 
-#### See also: [[..reference-stes|Full Reference List (APA)]]
+#### See also: [[..reference-sites|Full Reference List (APA)]]
 

@@ -1,5 +1,6 @@
 ---
-title: Shooters and First Person
+"title: Shooters and First Person": "Date: 2026-12-11"
+Date: 2026-12-11
 ---
 # Shooters & First-Person
 

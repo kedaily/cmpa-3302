@@ -1,5 +1,6 @@
 ---
 title: Culture Fandom & Global Impact
+Date: 2026-12-11
 ---
 # Culture, Fandom & Global Impact
 

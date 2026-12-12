@@ -1,5 +1,6 @@
 ---
 title: Foundational Innovators
+Date: 2026-12-11
 ---
 # Foundational Innovators
 

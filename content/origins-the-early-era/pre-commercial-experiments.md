@@ -1,5 +1,6 @@
 ---
 title: Pre-Commercial Experiments
+Date: 2026-12-11
 ---
 # Pre-Commercial Experiments (1947-1970)
 
@@ -39,7 +40,7 @@ Focus was on proving technical concepts rather than entertainment value. These e
 
 [[1971-1972-the-breakthrough-year|1971-1972: The Breakthrough Year]]
 [[foundational-innovators|Foundational Innovators]]
-[[../technology-art-game-design/index|Technology, Art & Game Design]]
+
 
 
 [[origins-the-early-era/index|← Back to Origins The Early Era]]

@@ -1,5 +1,6 @@
 ---
 title: Preservation, Archives & Lost Media
+Date: 2026-12-11
 ---
 # Preservation, Archives & Lost Media
 
@@ -56,4 +57,4 @@ Video Game History Foundation. (n.d.). *What we’re doing*. https://gamehistory
 
 Wikipedia contributors. (2026). *Early history of video games*. Wikipedia. https://en.wikipedia.org/wiki/Early_history_of_video_games
 
-#### See also: [[..reference-stes|Full Reference List (APA)]]
+#### See also: [[..reference-sites|Full Reference List (APA)]]

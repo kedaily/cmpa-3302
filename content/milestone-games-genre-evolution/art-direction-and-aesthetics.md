@@ -1,5 +1,6 @@
 ---
 title: Art, Direction, and Aesthetics
+Date: 2026-12-11
 ---
 
 # Art Direction & Aesthetics

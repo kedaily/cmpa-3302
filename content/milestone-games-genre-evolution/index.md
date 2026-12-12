@@ -1,5 +1,6 @@
 ---
 title: Milestone Games & Genre Evolution
+Date: 2026-12-11
 ---
 # Milestone Games, Genres & Design
 

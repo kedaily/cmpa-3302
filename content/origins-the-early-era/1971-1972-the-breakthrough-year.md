@@ -1,5 +1,6 @@
 ---
 title: "1971-1972: The Breakthrough Year"
+Date: 2026-12-11
 ---
 # 1971-1972: The Breakthrough Year
 

@@ -1,5 +1,6 @@
 ---
 title: Graphics and Visual Styles
+Date: 2026-12-11
 ---
 # Graphics & Visual Styles
 

@@ -1,5 +1,6 @@
 ---
 title: Arcade Origins
+Date: 2026-12-11
 ---
 # Arcade Origins
 

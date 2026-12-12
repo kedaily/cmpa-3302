@@ -1,5 +1,6 @@
 ---
-title: Handheld Evolution
+"title: Handheld Evolution": Handheld Evolution
+Date: 2026-12-11
 ---
 # Handheld Evolution
 

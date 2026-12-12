@@ -1,5 +1,6 @@
 ---
 title: Early Era Legacy
+Date: 2026-12-11
 ---
 # Early Era Legacy
 

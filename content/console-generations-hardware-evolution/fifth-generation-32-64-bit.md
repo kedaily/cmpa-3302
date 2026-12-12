@@ -1,5 +1,6 @@
 ---
-title: Fifth Generation 32 and 64 bit
+title: Fifth Generation (32/64-bit)
+Date: 2026-12-11
 ---
 
 # Fifth Generation (32/64-bit)

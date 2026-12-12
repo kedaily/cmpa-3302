@@ -1,5 +1,6 @@
 ---
 title: Platformers and Action Adventures
+Date: 2026-12-11
 ---
 # Platformers & Action-Adventures
 

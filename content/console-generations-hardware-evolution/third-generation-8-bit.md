@@ -1,5 +1,6 @@
 ---
 title: Third-generation 8-bit
+Date: 2026-12-11
 ---
 # Third Generation (8-bit)
 

@@ -1,7 +1,7 @@
 ---
 title: The Smithsonian Institution Collections
+Date: 2026-12-11
 ---
-
 # Organizing System Analysis: Smithsonian Institution Collections Search Center
 
 The Smithsonian Institution's Collections Search Center is a unified public portal to more than 18 million records from the Institution's museums, archives, libraries, and research centers. It combines the diverse holdings into a single searchable interface.

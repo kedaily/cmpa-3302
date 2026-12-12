@@ -1,5 +1,6 @@
 ---
 title: Home Consoles of the 1970s
+Date: 2026-12-11
 ---
 # Home Consoles of the 1970s
 

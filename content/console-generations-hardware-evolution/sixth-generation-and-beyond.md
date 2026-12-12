@@ -1,5 +1,6 @@
 ---
 title: Sixth Generation and Beyond
+Date: 2026-12-11
 ---
 # Sixth Generation & Beyond
 

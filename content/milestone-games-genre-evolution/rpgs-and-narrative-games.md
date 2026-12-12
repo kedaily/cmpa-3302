@@ -1,5 +1,6 @@
 ---
 title: RPGs and Narrative Games
+Date: 2026-12-11
 ---
 # RPGs & Narrative Games
 

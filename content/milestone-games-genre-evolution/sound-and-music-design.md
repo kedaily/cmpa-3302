@@ -1,5 +1,6 @@
 ---
 title: Sound and Music Design
+Date: 2026-12-11
 ---
 # Sound & Music Design
 

@@ -1,5 +1,6 @@
 ---
 title: Puzzle Strategy and Simulation
+Date: 2026-12-11
 ---
 # Puzzle, Strategy & Simulation
 

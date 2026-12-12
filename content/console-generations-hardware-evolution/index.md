@@ -1,5 +1,6 @@
 ---
 title: Console Generations & Hardware Evolution
+Date: 2026-12-11
 ---
 # Console Generations & Hardware Evolution
 
@@ -18,7 +19,7 @@ Console hardware has evolved in distinct generations, each defined by major leap
 
 ## Related Categories
 
- - Games, genres, and design techniques enabled by each generation --> [[../milestone-games-genres-evolution/index|Milestone Games, Genres & Design]]
+ - Games, genres, and design techniques enabled by each generation --> [[../milestone-games-genre-evolution/index|Milestone Games, Genre & Design]]
  - Early hardware foundations --> [[../origins-the-early-era/index|Origins & The Early Era]]
 
 [[../index|← Back to Knowledge Base Home]]
