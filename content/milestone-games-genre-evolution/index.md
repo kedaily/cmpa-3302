@@ -25,5 +25,12 @@ Landmark titles codify mechanics, invent or redefine genres, and demonstrate the
 | [[sound-and-music-design\|Sound & Music Design]]                            | Chiptunes, adaptive scores, and the evolution of game audio              |
 | [[gameplay-mechanics-and-level-design\| Gameplay Mechanics & Level Design]] | Core loops, difficulty curves, and spatial design principles             |
 | [[art-direction-and-aesthetics\|Art Direction & Aesthetics]]                | Pixel art, low-poly, cel-shading, and artistic movements in games        |
+## Related Categories
 
-Return to the [[content/index|Homepage]] 
+- Hardware generations that hosted these games and enabled the techniques --> [[../console-generations-hardware-evolution/index|Console Generations & Hardware Evolution]]
+- Foundational pre-1980s experiments --> [[../origins-the-early-era/index| Origins & The Early Era]]
+- Business and market context --> [[../industry-business-market-shifts/index|Industry, Business & Market Shifts]]
+
+Return to the [[../index|<-- Back to Knowledge Base Home]] 
+
+#### See also: [[../reference-sites|Full Reference List (APA)]] 
