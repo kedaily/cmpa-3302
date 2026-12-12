@@ -1,7 +1,7 @@
 ---
 title: Video Game Consoles Knowledge Base Docs Websites
 ---
-# Video Game Consoles Knowledge Base Docs Websites
+# Homepage
 
 
 ## Main Categories
@@ -18,9 +18,6 @@ title: Video Game Consoles Knowledge Base Docs Websites
 -[[industry-business-market-shifts/index|Industry, Business & Market Shifts]]
 
 ---
--[[technology-art-game-design/index|Technology, Art & Game Design]]
-
----
 -[[culture-fandom-global-impact/index|Culture, Fandom & Global Impact]]
 
 ---
@@ -33,3 +30,5 @@ title: Video Game Consoles Knowledge Base Docs Websites
 -[[org-system-analysis/index|The Smithsonian Institution Collections]]
 
 ---
+
+#### See Also: [[reference-sites|Full Reference List (APA)]]
