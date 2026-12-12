@@ -13,7 +13,7 @@ Coin-operated arcade machines generated revenue one play at a time. Manufacturer
 
 In North America the early 1980s saw a flood of low-quality titles, overproduction, and loss of consumer confidence. Retailers cleared inventory at steep discounts and many companies exited the market. The crash is often symbolized by unsold cartridges (including the poorly received *E.T. the Extra-Terrestrial*) buried in a New Mexico landfill.
 
-![Graded Atari cartridges associated with the 1983 crash](images/crash-1983.jpg)
+![Graded Atari cartridges associated with the 1983 crash](crash-1983.jpg)
 
 Nintendo’s controlled licensing program for the NES restored retailer and consumer trust. Strict quality guidelines, a lockout chip, and a limited number of approved publishers created a more stable market and established the modern console licensing model.
 
@@ -21,13 +21,13 @@ Nintendo’s controlled licensing program for the NES restored retailer and cons
 
 For decades most games were sold as physical media through specialty stores, electronics chains, and big-box retailers. Shelf space, marketing budgets, and holiday release windows strongly influenced commercial success. Used-game sales and trade-in programs became significant parts of the retail ecosystem.
 
-![Video game retail store with shelves of cartridges and discs](images/retail-store.jpg)
+![Video game retail store with shelves of cartridges and discs](retail-store.jpg)
 
 ## Digital Distribution and Platform Power
 
 Beginning in the 2000s, digital storefronts such as Steam, the PlayStation Store, Xbox Live Marketplace, and the Nintendo eShop reduced reliance on physical inventory. Developers could reach audiences directly, update games after release, and experiment with smaller titles. Platform holders gained new revenue streams through store commissions, subscription services, and microtransactions.
 
-![Steam digital storefront interface](images/digital-storefront.jpg)
+![Steam digital storefront interface](digital-storefront.jpg)
 
 Free-to-play models, live-service games, and in-game purchases further changed how many titles generate ongoing revenue. At the same time, indie developers and smaller studios gained visibility through digital platforms that lowered traditional barriers to entry.
 
